@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<article author="" title="test with bold, italic"><content><p>test </p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p style="text-align:center"><strong>asdLorem ipsum dolor sit amet, consectetur adipiscing elit. Quis asdistud possit, inquit, negare? sQuodcumque in mentem incideret, et quodcumque tamquam occurreret. Duo Reges: construasdasd</strong>adctio interrete. Itaque &#xA5;nostrum est-quod nostrum dico, artis est-ad ea principia, quae accepimus. Issdnnumerabilia dici possunt in hanc sententiam, sed non ne<em>cesse est. Sed potestne rerum maiffffffor esse dissensio? Quantum Aristoxensdfi ingenium consumptum videmus in musicis? Quia dolori non fffffvolupta</em>s contraria est, sed doloris privatio. </p>
+<!-- /wp:paragraph --></content><headline>test with bold, italic</headline></article>
