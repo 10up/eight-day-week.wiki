@@ -26,6 +26,7 @@ Activate the plugin on the site
 **Expected Results:**
 
 The plugin should activate with no errors.
+
 ---
 
 ### Create Issue Status
@@ -103,6 +104,7 @@ The plugin should activate with no errors.
 - New Print issue should be created.
 - New issues should be export in Zip file
 - All article should be in zip file with .xml format
+
 ---
 
 ### Verify that user can add multiple Section on print issue
@@ -126,6 +128,7 @@ The plugin should activate with no errors.
 **Expected Results:**
 
 Multiple section should be created on print issue.
+
 ---
 
 ### Edit Print issue
@@ -141,6 +144,7 @@ Multiple section should be created on print issue.
 **Expected Results:**
 
 Print issue should be updated as per modification 
+
 ---
 
 ### View Print issue
@@ -154,6 +158,7 @@ Print issue should be updated as per modification
 **Expected Results:**
 
 Print issue will be appeared in "Read Only" mode
+
 ---
 
 ### Delete Print issue
@@ -167,6 +172,7 @@ Print issue will be appeared in "Read Only" mode
 **Expected Results:**
 
 You should delete the Print issue
+
 ---
 
 ### Ensure that this plugin creates custom roles for print issues 
@@ -184,4 +190,5 @@ You should delete the Print issue
 - The Print Editor role offers full access to the creation interfaces, such as Print Issue, Article Status, Print Publication, etc.
 
 - The Print Production role offers read-only access to a Print Issues. The XML export tool is also available to Production users.
+
 ---
