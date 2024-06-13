@@ -113,6 +113,7 @@ The plugin should activate with no errors.
 13. Repeate same steps #8 to #12 to create another section
 
 **Expected Results:**
+
 Multiple section should be created on print issue.
 ---
 
@@ -126,6 +127,7 @@ Multiple section should be created on print issue.
 5. Click on "Save"
 
 **Expected Results:**
+
 Print issue should be updated as per modification 
 ---
 
@@ -137,6 +139,7 @@ Print issue should be updated as per modification
 3. Hover on issue and click on "View"
 
 **Expected Results:**
+
 Print issue will be appeared in "Read Only" mode
 ---
 
@@ -148,6 +151,7 @@ Print issue will be appeared in "Read Only" mode
 3. Hover on issue and click on "Trash"
 
 **Expected Results:**
+
 You should delete the Print issue
 ---
 
@@ -161,6 +165,7 @@ You should delete the Print issue
 5. Click on "Change" Button
 
 **Expected Results:**
+
 - The Print Editor role offers full access to the creation interfaces, such as Print Issue, Article Status, Print Publication, etc.
 
 - The Print Production role offers read-only access to a Print Issues. The XML export tool is also available to Production users.
