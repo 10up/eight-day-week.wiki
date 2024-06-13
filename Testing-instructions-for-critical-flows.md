@@ -19,16 +19,19 @@ The zip file should successfully upload to the WP test site.
 Activate the plugin on the site
 
 **Test steps:**
+
 1. Go to Plugins > Installed Plugins
 2. Click on the activate link under the Eight day week plugin
 
 **Expected Results:**
+
 The plugin should activate with no errors.
 ---
 
 ### Create Issue Status
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Print > Issue Statuses
 3. Enter Status Name (i.e. Active)
@@ -36,6 +39,7 @@ The plugin should activate with no errors.
 5. Edit status by click on edit link on RHS status list.
 
 **Expected Results:**
+
 - Issues status should be created successfully
 - Issue should be updated successfully
 
@@ -44,6 +48,7 @@ The plugin should activate with no errors.
 ### Create Article Status
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Print > Article Status
 3. Enter Status Name (i.e. Active)
@@ -51,6 +56,7 @@ The plugin should activate with no errors.
 5. Edit status by click on edit link on RHS status list.
 
 **Expected Results:**
+
 - Article Status should be created successfully
 - Article Status be updated successfully
 
@@ -59,6 +65,7 @@ The plugin should activate with no errors.
 ### Create Publications
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Print > Publications
 3. Enter Publications Name (i.e. Monthly News)
@@ -66,6 +73,7 @@ The plugin should activate with no errors.
 5. Edit status by click on edit link on RHS status list.
 
 **Expected Results:**
+
 - Publications should be created successfully
 - Publications be updated successfully
 
@@ -74,6 +82,7 @@ The plugin should activate with no errors.
 ### Create New Print Issues and export
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Print > Print Issues
 3. Click on "Add New Post"
@@ -90,6 +99,7 @@ The plugin should activate with no errors.
 14. Now Click on Save
 
 **Expected Results:**
+
 - New Print issue should be created.
 - New issues should be export in Zip file
 - All article should be in zip file with .xml format
@@ -98,6 +108,7 @@ The plugin should activate with no errors.
 ### Verify that user can add multiple Section on print issue
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Print > Print Issues
 3. Click on "Add New Post"
@@ -120,6 +131,7 @@ Multiple section should be created on print issue.
 ### Edit Print issue
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Print > Print Issues
 3. Hover on issue and click on "Edit"
@@ -134,6 +146,7 @@ Print issue should be updated as per modification
 ### View Print issue
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Print > Print Issues
 3. Hover on issue and click on "View"
@@ -146,6 +159,7 @@ Print issue will be appeared in "Read Only" mode
 ### Delete Print issue
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Print > Print Issues
 3. Hover on issue and click on "Trash"
@@ -158,6 +172,7 @@ You should delete the Print issue
 ### Ensure that this plugin creates custom roles for print issues 
 
 **Test steps:**
+
 1. Go to Admin
 2. Click on Users 
 3. Select the user which you want to change the role
